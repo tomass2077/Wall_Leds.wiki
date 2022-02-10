@@ -10,10 +10,23 @@ Example:
  |5,15|15,15|25,15|35,15|45,15|55,15|65,15|75,15|85,15|
  |5,25|15,25|25,25|35,25|45,25|55,25|65,25|75,25|85,25|
 
-## Input file
+## Files
+### Input file
 
 |Name|Parameters|
 |-----|-----|
 | Resolution | 90 X 30|
 | Framerate | 10 fps|
-| Frames | 1-255|
+| Length | 1-120 frames|
+| Type | .mp4|
+
+### Output file
+Naming:
+Frames_Name.dat
+
+|Name|Parameters|
+|-----|-----|
+| Resolution | 90 X 30|
+| Framerate | 10 fps|
+| Length | 1-120 frames|
+| Type | .mp4|
